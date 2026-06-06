@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FARM GPT - AI FOR FARMERS</title>
+    <meta name="description" content="An AI-powered smart farmer advisory platform providing intelligent agricultural guidance through text, voice, and image interaction.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="particles-bg"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="icon.png" alt="Logo" class="nav-logo-img" onerror="this.style.display='none'">
+            <span>FARM <span class="neon-text">GPT</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#workflow">Workflow</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content fade-in">
+                <h1 class="main-title">FARM <span class="neon-text">GPT</span></h1>
+                <h2 class="subtitle">AI FOR FARMERS</h2>
+                <p class="description">
+                    An AI-powered smart farmer advisory platform providing intelligent agricultural guidance through text, voice, and image interaction.
+                </p>
+                <div class="hero-qrs">
+                    <div class="hero-qr-card">
+                        <img src="web-qr.jpeg" alt="Web App QR" class="hero-qr-img">
+                        <div class="hero-qr-info">
+                            <i class="fa-solid fa-globe"></i>
+                            <span>Web Platform</span>
+                        </div>
+                        <a href="https://farmer-web-frontend-gamma.vercel.app/" target="_blank" class="glow-btn primary qr-btn">Visit Web</a>
+                    </div>
+                    <div class="hero-qr-card">
+                        <img src="app-qr.jpeg" alt="Android App QR" class="hero-qr-img">
+                        <div class="hero-qr-info">
+                            <i class="fa-brands fa-android"></i>
+                            <span>Android App</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About FARM GPT Section -->
+        <section id="about" class="about-section">
+            <h2 class="section-title fade-in">About <span class="neon-text">Us</span></h2>
+            <div class="about-content glass-panel fade-in">
+                <div class="about-grid">
+                    <div class="about-item">
+                        <i class="fa-solid fa-brain neon-icon"></i>
+                        <h4>AI-Powered Advisory</h4>
+                        <p>Intelligent farmer advisory system driven by cutting-edge AI.</p>
+                    </div>
+                    <div class="about-item">
+                        <i class="fa-solid fa-leaf neon-icon"></i>
+                        <h4>Real-Time Guidance</h4>
+                        <p>Get instant, actionable crop guidance tailored to your farm.</p>
+                    </div>
+                    <div class="about-item">
+                        <i class="fa-solid fa-microphone neon-icon"></i>
+                        <h4>Voice Input</h4>
+                        <p>Speak naturally to get answers without typing.</p>
+                    </div>
+                    <div class="about-item">
+                        <i class="fa-solid fa-camera neon-icon"></i>
+                        <h4>Disease Detection</h4>
+                        <p>Identify plant diseases instantly using image-based detection.</p>
+                    </div>
+                    <div class="about-item">
+                        <i class="fa-solid fa-language neon-icon"></i>
+                        <h4>Bilingual Support</h4>
+                        <p>Fully supports Tamil & English languages for accessibility.</p>
+                    </div>
+                    <div class="about-item">
+                        <i class="fa-solid fa-comments neon-icon"></i>
+                        <h4>Conversational AI</h4>
+                        <p>Interactive and easy-to-use conversational assistant.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Features Section -->
+        <section id="features" class="features-section">
+            <h2 class="section-title fade-in">Core <span class="neon-text">Features</span></h2>
+            <div class="features-grid">
+                <div class="feature-card glass-card hover-glow fade-in">
+                    <i class="fa-solid fa-wave-square"></i>
+                    <h4>Voice-to-Text</h4>
+                </div>
+                <div class="feature-card glass-card hover-glow fade-in delay-1">
+                    <i class="fa-solid fa-image"></i>
+                    <h4>Image Detection</h4>
+                </div>
+                <div class="feature-card glass-card hover-glow fade-in delay-2">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <h4>AI Recommendations</h4>
+                </div>
+                <div class="feature-card glass-card hover-glow fade-in">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <h4>Text-to-Speech</h4>
+                </div>
+                <div class="feature-card glass-card hover-glow fade-in delay-1">
+                    <i class="fa-solid fa-seedling"></i>
+                    <h4>Crop & Growth Stage Guidance</h4>
+                </div>
+                <div class="feature-card glass-card hover-glow fade-in delay-2">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <h4>Mobile + Web Access</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Workflow Section -->
+        <section id="workflow" class="workflow-section">
+            <h2 class="section-title fade-in">How It <span class="neon-text">Works</span></h2>
+            <div class="workflow-container fade-in">
+                <div class="workflow-step">
+                    <div class="step-icon"><i class="fa-solid fa-user-tie"></i></div>
+                    <h4>Farmer</h4>
+                </div>
+                <i class="fa-solid fa-arrow-down workflow-arrow"></i>
+                <div class="workflow-step">
+                    <div class="step-icon"><i class="fa-solid fa-keyboard"></i> <i class="fa-solid fa-microphone"></i> <i class="fa-solid fa-camera"></i></div>
+                    <h4>Input (Text / Voice / Image)</h4>
+                </div>
+                <i class="fa-solid fa-arrow-down workflow-arrow"></i>
+                <div class="workflow-step">
+                    <div class="step-icon"><i class="fa-solid fa-server"></i></div>
+                    <h4>Backend Processing</h4>
+                </div>
+                <i class="fa-solid fa-arrow-down workflow-arrow"></i>
+                <div class="workflow-step">
+                    <div class="step-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h4>AI Analysis</h4>
+                </div>
+                <i class="fa-solid fa-arrow-down workflow-arrow"></i>
+                <div class="workflow-step">
+                    <div class="step-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h4>Smart Recommendation</h4>
+                </div>
+                <i class="fa-solid fa-arrow-down workflow-arrow"></i>
+                <div class="workflow-step glow-step">
+                    <div class="step-icon"><i class="fa-solid fa-hand-holding-hand"></i></div>
+                    <h4>Farmer Guidance</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Technologies Section -->
+        <section id="technologies" class="tech-section">
+            <h2 class="section-title fade-in">Powered <span class="neon-text">By</span></h2>
+            <div class="tech-container fade-in">
+                <div class="tech-badge">HTML5</div>
+                <div class="tech-badge">CSS3</div>
+                <div class="tech-badge">JavaScript</div>
+                <div class="tech-badge">Node.js</div>
+                <div class="tech-badge">Express.js</div>
+                <div class="tech-badge">Firebase</div>
+                <div class="tech-badge highlight-badge">Groq AI</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 7. Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">FARM <span class="neon-text">GPT</span></div>
+            <div class="footer-slogan">AI FOR FARMERS</div>
+            <div class="footer-links">
+                <a href="#"><i class="fa-brands fa-github"></i> GitHub [Placeholder]</a>
+                <span>|</span>
+                <span>Team [Placeholder]</span>
+            </div>
+            <p class="copyright">&copy; <span id="year"></span> FARM GPT. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
